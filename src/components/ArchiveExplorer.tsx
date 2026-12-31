@@ -36,7 +36,7 @@ const LightboxModal = dynamic(
 export function ArchiveExplorer() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { manifest, hydrated } = useArchiveStore();
+  const { manifest } = useArchiveStore();
 
   const [contactOpen, setContactOpen] = useState(false);
 
@@ -242,17 +242,8 @@ export function ArchiveExplorer() {
             <TypeSpecimen items={currentFolder.typography} />
           )}
 
-          {/* Loading Skeleton before client hydration */}
-          {!hydrated ? (
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {Array.from({ length: 6 }).map((_, i) => (
-                <div
-                  key={i}
-                  className="h-72 animate-pulse border border-ink/10 bg-paper/70"
-                />
-              ))}
-            </div>
-          ) : visibleItems.length === 0 ? (
+          {/* Pre-rendered Exhibition Grid & Index */}
+          {visibleItems.length === 0 ? (
             <EmptyState
               query={searchQuery}
               category={activeCategory}

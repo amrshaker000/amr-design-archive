@@ -25,9 +25,33 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AMR SHAKER — Design Archive | معرض الهويات البصرية والتصميم",
+  metadataBase: new URL("https://amr-design-archive.vercel.app"),
+  title: "AMR SHAKER — Brand & Event Visual Identities Archive",
   description:
-    "Curated graphic design and visual identity archive by Amr Shaker — brand guidelines, color systems, typography, print deliverables, and reusable Canva templates.",
+    "Curated graphic design, brand systems, and event visual identities by Amr Shaker (عمرو شاكر) — Restart Event, Rafeeqi, Ronaq, Idkhal Sorour, Control Your Future, Camp Sanad, and TEDxHITU.",
+  openGraph: {
+    title: "AMR SHAKER — Brand & Event Visual Identities Archive",
+    description:
+      "Curated graphic design, brand systems, color palettes, print deliverables, and event visual identities by Amr Shaker.",
+    url: "https://amr-design-archive.vercel.app",
+    siteName: "Amr Shaker Design Archive",
+    type: "website",
+    images: [
+      {
+        url: "/og-preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Amr Shaker — Brand & Event Visual Identities Archive",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AMR SHAKER — Brand & Event Visual Identities Archive",
+    description:
+      "Curated brand systems, event visual identities, print deliverables, and templates by Amr Shaker.",
+    images: ["/og-preview.png"],
+  },
 };
 
 export default function RootLayout({

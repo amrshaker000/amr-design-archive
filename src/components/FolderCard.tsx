@@ -55,7 +55,7 @@ export function FolderCard({ folder, index, onOpen }: FolderCardProps) {
           />
 
           {/* Raised Proof Sheet Thumbnail */}
-          <div className="relative aspect-[16/10] w-full overflow-hidden border border-ink/10 bg-proof">
+          <div className="relative aspect-[4/3] w-full overflow-hidden border border-ink/10 bg-proof p-1.5">
             {!imgError ? (
               <img
                 src={folder.coverSrc}
@@ -64,7 +64,7 @@ export function FolderCard({ folder, index, onOpen }: FolderCardProps) {
                 height={folder.coverHeight}
                 loading={index < 4 ? "eager" : "lazy"}
                 onError={() => setImgError(true)}
-                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
               />
             ) : (
               <div className="flex h-full w-full flex-col items-center justify-center gap-1 bg-proof p-4 text-center">

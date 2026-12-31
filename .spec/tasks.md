@@ -1,16 +1,14 @@
-# Tasks — Amr Shaker Design Archive
+# Tasks — End-to-End Upgrade (`amr-design-archive`)
 
-Ordered riskiest-first (each task complexity <= 7):
-
-- [x] **T1 (C=3):** Inspect `d:\Amr-OS` workspace, `profile/amr-profile.md`, and `accounts/access-map.md`.
-- [x] **T2 (C=5):** Scan Canva Brand Kits, folders, Brand Templates, and key design documents.
-- [x] **T3 (C=4):** Attempt Google Drive scan for `بورتفوليو عمرو` and diagnose token expiry blocker.
-- [x] **T4 (C=3):** Create `.spec/` docs (`constitution.md`, `spec.md`, `plan.md`, `tasks.md`) and `INGESTION_REPORT.md`.
-- [ ] **T5 (C=2):** **CHECKPOINT:** User sign-off on `INGESTION_REPORT.md` (+ optional Drive OAuth refresh or local folder drop).
-- [ ] **T6 (C=6):** Export verified Canva design pages & copy local `rtc-2027` assets into `public/assets/` as optimized WebP/PNG.
-- [ ] **T7 (C=5):** Author `src/data/archive.manifest.ts` and pure tree utilities (`src/lib/archive-utils.ts`).
-- [ ] **T8 (C=5):** Scaffold Next.js App Router (`output: 'export'`), Tailwind CSS, Google Fonts, Tactile Printmaker design tokens.
-- [ ] **T9 (C=6):** Build `TopBar`, `ArchiveExplorer`, `FolderCard`, `FileCard`, `IndexList`, `Breadcrumbs`, `EmptyState`.
-- [ ] **T10 (C=5):** Build `ColorSwatchGrid`, `TypeSpecimen`, `LogoToggleCard`, `ContactDrawer`, and dynamic `LightboxModal`.
-- [ ] **T11 (C=4):** Run `tsc --noEmit`, `eslint`, and `npm run build` with zero errors.
-- [ ] **T12 (C=6):** Live browser QA at `375px`, `768px`, and `1280px+` (screenshots, RTL/LTR, keyboard nav, deep links, 0 console/404 errors).
+- [x] **E1 (C=4):** Recursively index `F:\dddd` (read-only: 7,396 dirs, 82,927 files).
+- [x] **E2 (C=4):** Scan Canva for all 5 mandatory events, brands, and dynamic qualifying identities.
+- [x] **E3 (C=3):** Inspect target Google Drive folder `1HThY9zI4h805DCaU-dWWAg3jjkhQumnx` & verify auth status.
+- [x] **E4 (C=5):** Visually audit candidates on 1–10 rubric, deduplicate, and extract verified HEX/fonts.
+- [x] **E5 (C=3):** Write `DISCOVERY_AND_UPLOAD_PLAN.md` and pause for approval.
+- [ ] **E6 (C=3):** **CHECKPOINT:** User approves plan & enables Google Drive upload (`gdrive` plugin or OAuth refresh).
+- [ ] **E7 (C=5):** Copy/export curated assets to `.staging/` with clean editorial filenames (`F:\dddd` untouched).
+- [ ] **E8 (C=6):** Upload structured Brand & Event Visual Identity folders to Google Drive & log `DRIVE_SYNC_REPORT.md`.
+- [ ] **E9 (C=6):** Optimize portfolio WebP assets into `public/assets/`, purge orphans, and update `src/data/archive.manifest.ts` (Tier 1 & Tier 2).
+- [ ] **E10 (C=6):** Fix SSR/Static Pre-rendering in `src/app/page.tsx` + add `1200x630` OG image & full metadata.
+- [ ] **E11 (C=5):** Run `tsc --noEmit`, lint, `npm run build`, HTML check, and `375px`/`768px`/`1280px` QA.
+- [ ] **E12 (C=3):** Push to GitHub `main` and verify Vercel production deployment `READY`.
